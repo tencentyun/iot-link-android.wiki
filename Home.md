@@ -37,7 +37,3 @@
   * 若不使用微信授权登录功能，**WXAccessAppId** 设置为**长度为0字符串**即可。
   
 完成上述配置后，依赖 Android studio 的构建，即可在手机上运行。
-
-腾讯连连开源体验版可扫描下面二维码进行安装
-
-<img src="https://www.pgyer.com/app/qrcode/M7eL?sign=&auSign=&code=" width = "20%" height = "20%" div align=center />
