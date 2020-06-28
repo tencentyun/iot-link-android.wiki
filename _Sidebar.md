@@ -1,5 +1,5 @@
-## License
+#### License
 - 查看 [License](LICENSE)
 
-## FAQ
+#### FAQ
 - See [Log](log/log-en.md)
