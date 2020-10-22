@@ -15,4 +15,5 @@
 ## Information
 
 * [下载安装](https://github.com/tencentyun/iot-link-android/wiki/下载安装)
+* [App域名](https://github.com/tencentyun/iot-link-android/wiki/腾讯连连App域名列表)
 * [Donate](https://github.com/tencentyun/iot-link-android)
