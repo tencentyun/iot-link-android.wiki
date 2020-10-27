@@ -8,4 +8,4 @@
 以下是代码中使用的固定uin:
 | 固定的UIN                                        | 场景                   | 对应文件                    |负责人|
 | ----------------------------------------------- | ---------------------- | --------------------------|-----|
-| uin=help_center_h5&api_uin=help_center_h5_api   | 帮助和反馈              | HelpWebViewActivity.kt   |ziming|
+| uin=help_center_h5&api_uin=help_center_h5_api   | 帮助和反馈              | HelpWebViewActivity.kt   |wenjun|
