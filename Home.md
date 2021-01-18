@@ -5,6 +5,7 @@
 * [第三方APP部署流程](https://github.com/tencentyun/iot-link-android/blob/master/doc/第三方APP部署流程.md)
 * [第三方定制APP接入指南](https://github.com/tencentyun/iot-link-android/blob/master/doc/第三方定制APP接入指南.md)
 * [第三方定制APP常见问题](https://github.com/tencentyun/iot-link-android/blob/master/doc/第三方定制APP常见问题.md)
+* [获取日志](https://github.com/tencentyun/iot-link-android/blob/master/doc/项目辅助指南/抓取Demo日志.md)
 * [微信登录 API Reference](https://cloud.tencent.com/document/product/1081/40781)
 ## Communication
 
